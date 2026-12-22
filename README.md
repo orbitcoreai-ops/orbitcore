@@ -9,7 +9,7 @@ one answers. You need no account.
 
 - Windows 11 and 16 GB of memory. With 8 GB only the smallest model runs.
 - A graphics card with 6 GB for making pictures, or 8 GB for the coder.
-- Disk space for the models you choose. All of them together take about 44 GB.
+- Disk space for the models you choose. Chat opens after the first 3.4 GB, the Essentials take about 12 GB, and all the suggested models together about 46 GB.
 
 The installer is 69 MB. The app then looks at your PC and asks which models you want.
 
