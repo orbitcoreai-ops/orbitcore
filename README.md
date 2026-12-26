@@ -5,6 +5,16 @@ one answers. You need no account.
 
 **[Download for Windows](https://github.com/orbitcoreai-ops/orbitcore/releases/latest)** · [orbitcoreai.app](https://orbitcoreai.app)
 
+![OrbitCore AI writing code on a Windows PC](https://orbitcoreai.app/img/app-code.webp)
+
+## What it does
+
+- Answers everyday questions, writes emails and translates.
+- Answers questions about your own files and names the file and the page.
+- Works on your code. It starts out asking before each change.
+- Makes pictures.
+- Works offline once the models are downloaded.
+
 ## What you need
 
 - Windows 11 and 16 GB of memory. With 8 GB only the smallest model runs.
@@ -12,6 +22,21 @@ one answers. You need no account.
 - Disk space for the models you choose. Chat opens after the first 3.4 GB, the Essentials take about 12 GB, and all the suggested models together about 46 GB.
 
 The installer is 69 MB. The app then looks at your PC and asks which models you want.
+
+## Which model for 8 GB of graphics memory?
+
+We ran the four chat models on one PC with an RTX 4060 (8 GB) and 32 GB of memory: 40 short questions, each asked three
+times, with no web access and no calculator.
+
+| Model | Right answers | Tokens a second | Graphics memory |
+|---|---|---|---|
+| Qwen3.5 2B | 100 of 120 | 126 | 1.3 GB |
+| Qwen3.5 4B | 109 of 120 | 66 | 3.1 GB |
+| Qwen3.5 9B | 115 of 120 | 43 | 5.0 GB |
+| Qwen3.6 35B-A3B | 120 of 120 | 18 | 5.4 GB, the rest in normal memory |
+
+The questions are our own and few, so small differences can be chance.
+[How we tested, and what each model got wrong](https://orbitcoreai.app/8gb-ai-models)
 
 ## What is in this repository
 
