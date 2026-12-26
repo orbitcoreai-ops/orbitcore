@@ -38,6 +38,12 @@ times, with no web access and no calculator.
 The questions are our own and few, so small differences can be chance.
 [How we tested, and what each model got wrong](https://orbitcoreai.app/8gb-ai-models)
 
+## Guides
+
+[Run AI offline, step by step](https://orbitcoreai.app/run-ai-offline) · [Can my PC run it?](https://orbitcoreai.app/can-my-pc-run-ai) · [Ask about a PDF](https://orbitcoreai.app/ask-ai-about-pdf) · [Translate offline](https://orbitcoreai.app/translate-offline) · [Compared with LM Studio, Jan, Ollama and GPT4All](https://orbitcoreai.app/local-ai-apps)
+
+The app is in English, but it answers in other languages too. The first guide is also in [Español](https://orbitcoreai.app/ia-sin-internet), [Deutsch](https://orbitcoreai.app/ki-offline-nutzen), [Français](https://orbitcoreai.app/ia-hors-ligne) and [Português](https://orbitcoreai.app/ia-offline-no-pc).
+
 ## What is in this repository
 
 The installer, not the source code of the app. The open-source parts and the AI models belong to their makers and come
